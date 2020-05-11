@@ -1,3 +1,7 @@
+Q: Why are there two sets of cameras?
+
+A: When updating from 1.x to 2.x, you will see two sets of your cameras. Just delete the ones that are not working and set up your automations with the new cameras.
+
 Q: How do I enable motion detection alerts?
 
 A: Open the camera feed and press the settings gear in the top left. Select notifications and enable "Notifications on this device".
