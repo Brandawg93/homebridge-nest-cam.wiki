@@ -1,1 +1,1 @@
-Welcome to the homebridge-nest-cam2 wiki!
+Welcome to the homebridge-nest-cam wiki!
