@@ -9,3 +9,7 @@ A: Open the camera feed and press the settings gear in the top left. Select noti
 Q: Why is the stream slow/lagging/skipping?
 
 A: Your device running Homebridge must encode the stream into a format that iOS can recognize. This requires significant processing power for devices such as a Raspberry Pi. For more info, please read this issue.
+
+Q: Does this plugin work on HOOBS?
+
+A: This plugin was developed with [Homebridge](https://github.com/nfarina/homebridge). It may work on HOOBS but has not been tested. If you use HOOBS, use this plugin at your own risk, or [migrate to homebridge](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-to-migrate-from-HOOBS-to-Homebridge).
