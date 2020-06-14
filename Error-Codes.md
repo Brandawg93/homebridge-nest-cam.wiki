@@ -1,0 +1,11 @@
+### 5XX
+  * These errors are typically Nest server related issues and will usually go away on their own.
+  * Check the [Nest Status Page](https://status.nest.com/) to see if these errors are related to the Nest service being down.
+
+### 403
+  * These errors occur when your `"googleAuth"` object in your `config.json` is no longer valid.
+  * Reauthenticate by logging in again and setting up your `"googleAuth"` object.
+
+### 404
+  * These errors occur when your cameras are either offline or turned off.
+  * Check your router to ensure that your cameras have internet connection and ensure that they are tuned on in the Nest app.
