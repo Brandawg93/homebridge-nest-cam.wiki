@@ -13,6 +13,7 @@
 ### EAI_AGAIN
   * These errors occur when your DNS provider is unable to translate nest.com to an associated IP address.
   * Check your firewall and antivirus settings.
+  * Related issue: [112](https://github.com/Brandawg93/homebridge-nest-cam/issues/112)
 
 ### ENETUNREACH
   * These errors occur when homebridge cannot reach out to the internet.
