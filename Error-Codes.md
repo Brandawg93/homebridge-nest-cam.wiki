@@ -18,3 +18,4 @@
 ### ENETUNREACH
   * These errors occur when homebridge cannot reach out to the internet.
   * Check your network connection.
+  * Related issue: [105](https://github.com/Brandawg93/homebridge-nest-cam/issues/105)
