@@ -9,3 +9,11 @@
 ### 404
   * These errors occur when your cameras are either offline or turned off.
   * Check your router to ensure that your cameras have internet connection and ensure that they are tuned on in the Nest app.
+
+### EAI_AGAIN
+  * These errors occur when your DNS provider is unable to translate nest.com to an associated IP address.
+  * Check your firewall and antivirus settings.
+
+### ENETUNREACH
+  * These errors occur when homebridge cannot reach out to the internet.
+  * Check your network connection.
