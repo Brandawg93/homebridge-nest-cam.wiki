@@ -13,3 +13,7 @@ A: Your device running Homebridge must encode the stream into a format that iOS 
 Q: I'm getting a 4XX/5XX error code. What should I do?
 
 A: Check the [Error Codes page](https://github.com/Brandawg93/homebridge-nest-cam/wiki/Error-Codes) to see how to resolve various error codes.
+
+Q: I have to reauthenticate every so often. Is that normal?
+
+A: Yes, this is the same for the Nest website. Every so often, you will be asked to log in again.
