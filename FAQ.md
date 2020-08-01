@@ -17,3 +17,7 @@ A: Check the [Error Codes page](https://github.com/Brandawg93/homebridge-nest-ca
 Q: I have to reauthenticate every so often. Is that normal?
 
 A: Yes, this is the same for the Nest website. Every so often, you will be asked to log in again.
+
+Q: Why are my notifications 10 seconds behind?
+
+A: By default, the plugin polls for notifications every 10 seconds. You can try changing `alertTypes` to a lower value, but this may cause Nest to throw errors
