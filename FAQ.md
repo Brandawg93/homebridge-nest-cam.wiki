@@ -20,4 +20,8 @@ A: Yes, this is the same for the Nest website. Every so often, you will be asked
 
 **Q: Why are my notifications 10 seconds behind?**
 
-A: By default, the plugin polls for notifications every 10 seconds. You can try changing `alertTypes` to a lower value, but this may cause Nest to throw errors
+A: By default, the plugin polls for notifications every 10 seconds. You can try changing `alertTypes` to a lower value, but this may cause Nest to throw errors.
+
+**Q: Why are my Person and Sound notifications not working?**
+
+A: In order for these to work, you must have *either* an IQ camera or a Nest Aware subscription.
