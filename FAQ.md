@@ -25,3 +25,7 @@ A: By default, the plugin polls for notifications every 10 seconds. You can try 
 **Q: Why are my Person and Sound notifications not working?**
 
 A: In order for these to work, you must have *either* an IQ camera or a Nest Aware subscription.
+
+**Q: Why are my sensors/switches doubled?**
+
+A: Delete the camera in cache (Homebridge Settings) and restart homebridge.
