@@ -8,6 +8,4 @@ The values of `"issueToken"`, `"cookies"` and `"apiKey"` are specific to your Go
 6. Click on the last `iframerpc` call.
 7. In the Headers tab, under General, copy the entire `Request URL` (beginning with `https://accounts.google.com`, ending with `nest.com`). This is your `"issueToken"` in `config.json`.
 8. In the Headers tab, under Request Headers, copy the entire `cookie` (**include the whole string which is several lines long and has many field/value pairs**). This is your `"cookies"` in `config.json`.
-9. Click on the last `issue_jwt` call.
-10. In the Headers tab, under Request Headers, copy the entire `x-goog-api-key`. This is your `"apiKey"` in `config.json`.
-11. Do not log out of `home.nest.com`, as this will invalidate your credentials. Just close the browser tab.
+9. Do not log out of `home.nest.com`, as this will invalidate your credentials. Just close the browser tab.
