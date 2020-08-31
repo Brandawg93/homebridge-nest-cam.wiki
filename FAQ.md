@@ -8,7 +8,7 @@ A: Open the camera feed and press the settings gear in the top left. Select noti
 
 **Q: Why is the stream slow/lagging/skipping?**
 
-A: Your device running Homebridge must encode the stream into a format that iOS can recognize. This requires significant processing power for devices such as a Raspberry Pi. For more info, please read this issue.
+A: Your device running Homebridge must encode the stream into a format that iOS can recognize. This requires significant processing power for devices such as a Raspberry Pi.
 
 **Q: I'm getting a 4XX/5XX error code. What should I do?**
 
