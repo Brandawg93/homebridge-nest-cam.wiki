@@ -20,3 +20,6 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
 7. In the Headers tab, under General, copy the entire `Request URL` (beginning with `https://accounts.google.com`, ending with `nest.com`). This is your `"issueToken"` in `config.json`.
 8. In the Headers tab, under Request Headers, copy the entire `cookie` (**include the whole string which is several lines long and has many field/value pairs**). This is your `"cookies"` in `config.json`.
 9. Do not log out of `home.nest.com`, as this will invalidate your credentials. Just close the browser tab.
+
+**Notes:**
+- If you are using this guide to authenticate [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) as well, your `"apiKey"` will be the same as the previous value. It should never change. Simply copy the new `"issueToken"` and `"cookies"` into the old ones and leave `"apiKey"` alone, and it should work.
