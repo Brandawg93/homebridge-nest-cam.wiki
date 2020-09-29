@@ -23,3 +23,13 @@
   * These errors occur when homebridge cannot reach out to the internet.
   * Check your network connection.
   * Related issue: [105](https://github.com/Brandawg93/homebridge-nest-cam/issues/105)
+
+### ENOTFOUND
+  * These errors occur when homebridge cannot connect to the specified web address.
+  * Make sure you can ping the web address in terminal on the device running homebridge.
+  * Check your firewall and antivirus settings.
+
+### ETIMEOUT
+  * These errors occur when it takes homebridge too long to connect to the specified web address.
+  * Make sure you can ping the web address in terminal on the device running homebridge.
+  * Check your firewall and antivirus settings.
