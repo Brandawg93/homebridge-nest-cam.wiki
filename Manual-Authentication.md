@@ -8,6 +8,7 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
 **Notes:** 
 - If your account has 2 factor authentication, use the `-h` flag to start the chromium browser in headful mode.
 - If you are unable to open the chromium browser, you may need to install it manually and try again.
+- Field testers, please use the `-ft` flag to be redirected to the correct site.
 
 ### Manually scraping the Nest Website
 
