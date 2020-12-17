@@ -29,3 +29,7 @@ A: In order for these to work, you must have *either* an IQ camera or a Nest Awa
 **Q: Why are my sensors/switches doubled?**
 
 A: Delete the camera in cache (Homebridge Settings) and restart homebridge.
+
+**Q: Why am I only receiving motion alerts and not person and sound alerts?**
+
+A: HomKit only has motion sensors (which is what person and sound events use). This is why the notification only says "motion".
