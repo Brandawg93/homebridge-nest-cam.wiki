@@ -8,7 +8,7 @@
 
 ### 404
   * These errors occur when your cameras are either offline or turned off.
-  * Check your router to ensure that your cameras have internet connection and ensure that they are tuned on in the Nest app.
+  * Check your router to ensure that your cameras have an internet connection and ensure that they are turned on in the Nest app.
 
 ### 429
   * These errors occur when you have several cameras and homebridge is contacting Nest too quickly.
@@ -26,10 +26,10 @@
 
 ### ENOTFOUND
   * These errors occur when homebridge cannot connect to the specified web address.
-  * Make sure you can ping the web address in terminal on the device running homebridge.
+  * Make sure you can ping the web address on the device running homebridge.
   * Check your firewall and antivirus settings.
 
 ### ETIMEOUT
   * These errors occur when it takes homebridge too long to connect to the specified web address.
-  * Make sure you can ping the web address in terminal on the device running homebridge.
+  * Make sure you can ping the web address on the device running homebridge.
   * Check your firewall and antivirus settings.
