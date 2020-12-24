@@ -1,1 +1,1 @@
-* [Nest Status](https://status.nest.com/)
+**[Nest Status](https://status.nest.com/)**
