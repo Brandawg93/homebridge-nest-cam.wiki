@@ -1,6 +1,11 @@
-**Q: Why are there two sets of cameras?**
+**Q: My Cameras show "No Response" but the thumbnails work properly. What should I do?**
 
-A: When updating from 1.x to 2.x, you will see two sets of your cameras. Just delete the ones that are not working and set up your automations with the new cameras.
+A: The most common reason for this issue is either FFmpeg is not installed or the device running Homebridge is unable to open ports on your network. Try these common fixes for the "No Response" issue:
+  - Windows
+    - Ensure Windows firewall is not blocking Homebridge from accessing any ports.
+  - Docker
+    - Ensure your Docker container is running in "HOST" mode.
+    - Ensure FFmpeg is installed *inside* the container.
 
 **Q: How do I enable motion detection alerts?**
 
