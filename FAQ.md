@@ -3,6 +3,8 @@
 A: The most common reason for this issue is either FFmpeg is not installed or the device running Homebridge is unable to open ports on your network. Try these common fixes for the "No Response" issue:
   - Windows
     - Ensure Windows firewall is not blocking Homebridge from accessing any ports.
+  - Mac OS
+    - Ensure that the device requesting a stream is not the device running Homebridge (i.e. don't try to stream from the Mac Home app while running Homebridge on the same Mac).
   - Docker
     - Ensure your Docker container is running in "HOST" mode.
     - Ensure FFmpeg is installed *inside* the container.
