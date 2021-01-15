@@ -1,3 +1,14 @@
+# v7.X.X and later
+A refresh token is a long life token given to an application during OAuth. To get a refresh token, follow these steps:
+
+1. If the plugin is installed globally, run `homebridge-nest-cam login`, otherwise, *ensure that you are in the plugin's root directory* and run `node dist/login.js`.
+2. Follow the onscreen instructions.
+3. Copy the refresh token to your `config.json`.
+
+**Notes:** 
+- Field testers, please use the `-ft` flag to be redirected to the correct site.
+
+# v6.X.X and older
 The values of `"issueToken"` and `"cookies"` are specific to your Google Account. To get them, follow these steps (only needs to be done once, as long as you stay logged into your Google Account).
 
 ### Using the CLI
