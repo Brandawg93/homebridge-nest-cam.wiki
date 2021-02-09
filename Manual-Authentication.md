@@ -11,18 +11,6 @@ A refresh token is a long life token given to an application during OAuth. To ge
 # Browser Cookies
 The values of `"issueToken"` and `"cookies"` are specific to your Google Account. To get them, follow these steps (only needs to be done once, as long as you stay logged into your Google Account).
 
-### Using the CLI
-1. If the plugin is installed globally, run `homebridge-nest-cam login`, otherwise, *ensure that you are in the plugin's root directory* and run `node dist/login.js`.
-2. Login to your Nest account.
-3. Copy the output to your `config.json`.
-
-**Notes:** 
-- If your account has 2 factor authentication, use the `-h` flag to start the chromium browser in headful mode.
-- If you are unable to open the chromium browser, you may need to install it manually and try again.
-- Field testers, please use the `-ft` flag to be redirected to the correct site.
-
-### Manually scraping the Nest Website
-
 1. Open a Chrome browser tab in Incognito Mode (or clear your cache).
 2. Open Developer Tools (View/Developer/Developer Tools).
 3. Click on 'Network' tab. Make sure 'Preserve Log' is checked.
