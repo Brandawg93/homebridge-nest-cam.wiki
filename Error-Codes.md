@@ -17,7 +17,7 @@
 ### ECONNABORTED
   * These errors occur when Nest takes too long to respond to Homebridge.
   * Check the [Nest Status Page](https://status.nest.com/) to see if these errors are related to the Nest service being down.
-  * Check your internet connection speed.
+  * Consider moving the plugin to a [Child Bridge](https://github.com/homebridge/homebridge/wiki/Child-Bridges).
 
 ### EAI_AGAIN
   * These errors occur when your DNS provider is unable to translate nest.com to an associated IP address.
