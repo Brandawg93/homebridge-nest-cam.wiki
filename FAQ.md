@@ -1,6 +1,8 @@
 **Q: My Cameras show "No Response" but the thumbnails work properly. What should I do?**
 
 A: The most common reason for this issue is either FFmpeg is not installed or the device running Homebridge is unable to open ports on your network. Try these common fixes for the "No Response" issue:
+  - General
+    - In the UI, go to Homebridge Settings > Network Interfaces and ensure that the correct interface is selected.
   - Windows
     - Ensure Windows firewall is not blocking Homebridge from accessing any ports.
   - Mac OS
