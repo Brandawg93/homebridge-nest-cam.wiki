@@ -48,7 +48,7 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
             "Zone"
         ],
         "importantOnly": true,
-        "motionDetection": true,
+        "motionDetection": false,
         "streamingSwitch": true,
         "chimeSwitch": false,
         "announcementsSwitch": false,
