@@ -47,3 +47,4 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
 
 **Notes:**
 - This is the same access_token that [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) uses if you want to grab from existing config*
+- All configuration must be done manually in your `config.json` - plugin-based config is not yet supported.
