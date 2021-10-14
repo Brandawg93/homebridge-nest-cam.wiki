@@ -39,11 +39,11 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
         "alertCheckRate": 10,
         "alertCooldownRate": 180,
         "alertTypes": [
-            "motion",
-            "sound",
-            "person",
-            "package_delivered",
-            "package_retrieved",
+            "Motion",
+            "Sound",
+            "Person",
+            "Package Delivered",
+            "Package Retrieved",
             "Face",
             "Zone"
         ],
