@@ -38,7 +38,15 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
         "streamQuality": 3,
         "alertCheckRate": 10,
         "alertCooldownRate": 180,
-        "alertTypes": null,
+        "alertTypes": [
+            "motion",
+            "sound",
+            "person",
+            "package_delivered",
+            "package_retrieved",
+            "Face",
+            "Zone"
+        ],
         "importantOnly": true,
         "motionDetection": true,
         "streamingSwitch": true,
