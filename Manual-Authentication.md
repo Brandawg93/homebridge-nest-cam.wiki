@@ -28,7 +28,8 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
 
 1. Cancel out of the initial authentication screen:
 
-   <img src="loginUI.png" width=450 />
+![LoginUI](https://github.com/Brandawg93/homebridge-nest-cam/blob/master/images/loginUI.png)
+
 2. Manually copy and paste this object template into your `config.json`, inside the `platforms` array:
 ```
 {
@@ -63,7 +64,8 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
 4. Once authenticated, change the URL and navigate to https://home.nest.com/session
 5. Grab the value associated with the `access_token` key:
 
-   <img src=home.Session.png width=600>
+![Session](https://github.com/Brandawg93/homebridge-nest-cam/blob/master/images/home.Session.png)
+
 6. Update your `config.json` and the `nest_token` key with the access token you copied, replacing `TOKEN_GOES_HERE`
 7. Make any additional modifications to the configuration based on the [available options](https://github.com/Brandawg93/homebridge-nest-cam#options)
 8. Save your configuration and restart the [child] bridge as necessary
