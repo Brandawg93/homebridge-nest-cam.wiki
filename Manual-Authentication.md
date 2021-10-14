@@ -63,18 +63,3 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
 **Notes:**
 - This is the same access_token that [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) uses if you want to grab from existing config
 - All configuration must be done manually in your `config.json` - plugin-based config is not yet supported.
-        "platform": "Nest-cam",
-    }
-    ```
-3. Log into https://home.nest.com and get to the main home screen
-4. Once authenticated, change the URL and navigate to https://home.nest.com/session
-5. Grab the value associated with the `access_token` key:
-
-   <img src=home.Session.png width=600>
-6. Update your `config.json` and the `nest_token` key with the access token you copied, replacing `TOKEN_GOES_HERE`
-7. Make any additional modifications to the configuration based on the [available options](https://github.com/Brandawg93/homebridge-nest-cam#options)
-8. Save your configuration and restart the [child] bridge as necessary
-
-**Notes:**
-- This is the same access_token that [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) uses if you want to grab from existing config
-- All configuration must be done manually in your `config.json` - plugin-based config is not yet supported.
