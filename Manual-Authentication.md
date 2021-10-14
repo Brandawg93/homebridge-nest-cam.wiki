@@ -23,3 +23,27 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
 
 **Notes:**
 - If you are using this guide to authenticate [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) as well, your `"apiKey"` will be the same as the previous value. It should never change. Simply copy the new `"issueToken"` and `"cookies"` into the old ones and leave `"apiKey"` alone, and it should work.
+
+# Nest Auth Token
+
+1. Cancel out of the initial authentication screen:
+
+   <img src="loginUI.png" width=450 />
+2. Manually copy and paste this object template into your `config.json`, inside the `platforms` array:
+    ```
+    {
+        "nest_token": "TOKEN_GOES_HERE",
+        "platform": "Nest-cam",
+    }
+    ```
+3. Log into https://home.nest.com and get to the main home screen
+4. Once authenticated, change the URL and navigate to https://home.nest.com/session
+5. Grab the value associated with the `access_token` key:
+
+   <img src=home.Session.png width=600>
+6. Update your `config.json` and the `nest_token` key with the access token you copied, replacing `TOKEN_GOES_HERE`
+7. Make any additional modifications to the configuration based on the [available options](https://github.com/Brandawg93/homebridge-nest-cam#options)
+8. Save your configuration and restart the [child] bridge as necessary
+
+**Notes:**
+- This is the same access_token that [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) uses if you want to grab from existing config*
