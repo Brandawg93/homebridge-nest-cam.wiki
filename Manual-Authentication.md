@@ -56,7 +56,7 @@ The values of `"issueToken"` and `"cookies"` are specific to your Google Account
         "doorbellSwitch": false,
         "audioSwitch": true
     },
-    "platform": "Nest-cam",
+    "platform": "Nest-cam"
 }
 ```
 3. Log into https://home.nest.com and get to the main home screen
